@@ -1,2 +1,2 @@
 # delta-demo
-apna clg cource 29
+apna clg cource 29.
